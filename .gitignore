@@ -1,0 +1,13 @@
+# Secrets - 絕對不要上傳！
+.streamlit/secrets.toml
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# IDE
+.vscode/
+.idea/
